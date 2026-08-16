@@ -85,7 +85,7 @@ Checking relationships between datasets.
 
 The cleaned datasets were then prepared for loading into the MongoDB environment.
 
-<img width="450" height="294" alt="MongoDB" src="https://github.com/user-attachments/assets/c60b5451-8cfc-4e16-a4f6-0a469f185548" />
+
 🐍 2. Python Data Processing
 
 Python was used to assist with data preparation and processing.
