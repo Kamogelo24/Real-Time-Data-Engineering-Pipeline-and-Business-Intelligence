@@ -34,7 +34,7 @@ The main objectives of the project were to:
 
 The overall pipeline developed for the project follows this structure:
 
-```text
+``
                  RAW / UNCLEANED DATA
                          │
                          ▼
